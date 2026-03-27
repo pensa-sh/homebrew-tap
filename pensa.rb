@@ -5,21 +5,21 @@
 class Pensa < Formula
   desc "A fast enough Python package and project manager, written in Go"
   homepage "https://github.com/juanbzz/pensa"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/juanbzz/pensa/releases/download/v0.1.0/pensa_0.1.0_darwin_amd64.tar.gz"
-      sha256 "cb8c07b2f6dc09df50b1854cb1c6f7ea8acd367423c7c7ee6129d815342e5a6f"
+      url "https://github.com/juanbzz/pensa/releases/download/v0.2.0/pensa_0.2.0_darwin_amd64.tar.gz"
+      sha256 "4c7d0a9813aba92e491572e4689168046dfab104ce856fd2bed1fa729721cd3c"
 
       define_method(:install) do
         bin.install "pensa"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/juanbzz/pensa/releases/download/v0.1.0/pensa_0.1.0_darwin_arm64.tar.gz"
-      sha256 "ff6a0e0ebf243393bab7d11f97dd1fe77e8c31ecb88a447a6c4b44824be4a7d3"
+      url "https://github.com/juanbzz/pensa/releases/download/v0.2.0/pensa_0.2.0_darwin_arm64.tar.gz"
+      sha256 "5696659ea5a940ecafd1fa0989c2c08cca02bbd7263f7242563dc7c96f5e5260"
 
       define_method(:install) do
         bin.install "pensa"
@@ -29,15 +29,15 @@ class Pensa < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/juanbzz/pensa/releases/download/v0.1.0/pensa_0.1.0_linux_amd64.tar.gz"
-      sha256 "43c15317fb9fe61dd33f30aa00959d66513ad014978491059a29fdfabf58cae8"
+      url "https://github.com/juanbzz/pensa/releases/download/v0.2.0/pensa_0.2.0_linux_amd64.tar.gz"
+      sha256 "e273b9332cf71863245d733c4636cd4eec625ee647a0964fae05e07b9475058d"
       define_method(:install) do
         bin.install "pensa"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/juanbzz/pensa/releases/download/v0.1.0/pensa_0.1.0_linux_arm64.tar.gz"
-      sha256 "31fe95d1586a3243406ddb06581ff1f5bea067b9a96820885339751fa84078b5"
+      url "https://github.com/juanbzz/pensa/releases/download/v0.2.0/pensa_0.2.0_linux_arm64.tar.gz"
+      sha256 "45a56a5686e66b4db31cb4d9fba5027a89e7344611482358bc1871a912224b55"
       define_method(:install) do
         bin.install "pensa"
       end
